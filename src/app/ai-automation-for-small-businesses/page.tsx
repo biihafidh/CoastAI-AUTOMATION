@@ -4,12 +4,12 @@ import Link from "next/link";
 const whatsappUrl = "https://wa.me/254726495238?text=Hi%20CoastAI!%20I%27d%20like%20to%20automate%20my%20business.";
 
 export const metadata: Metadata = {
-  title: "AI Automation for Small Businesses and Startups",
-  description: "Help your small business save time, respond to customers faster, capture leads, and streamline daily work with CoastAI chatbots and business automation.",
+  title: "AI Automation for Small Businesses in Kenya | CoastAI",
+  description: "Looking for AI automation in Kenya? CoastAI helps small businesses in Mombasa and across Kenya automate customer support, capture leads, and streamline daily work.",
   alternates: { canonical: "/ai-automation-for-small-businesses" },
   openGraph: {
-    title: "AI Automation for Small Businesses | CoastAI",
-    description: "Practical AI chatbots, WhatsApp automation, lead follow-up, and workflows for small businesses and startups.",
+    title: "AI Automation for Small Businesses in Kenya | CoastAI",
+    description: "AI chatbots, WhatsApp automation, lead follow-up, and practical business workflows for Kenyan small businesses and startups.",
     url: "https://coast-ai-automation.vercel.app/ai-automation-for-small-businesses",
     siteName: "CoastAI",
     type: "website"
