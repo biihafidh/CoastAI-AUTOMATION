@@ -4,12 +4,12 @@ import Link from "next/link";
 const whatsappUrl = "https://wa.me/254726495238?text=Hi%20CoastAI!%20I%27d%20like%20to%20automate%20my%20real%20estate%20business.";
 
 export const metadata: Metadata = {
-  title: "AI Automation for Real Estate Agencies and Property Businesses",
-  description: "CoastAI helps real estate agencies and property businesses manage enquiries, qualify leads, coordinate viewing requests, automate follow-ups, and improve customer communication.",
+  title: "Real Estate AI Automation in Kenya | Property Lead Chatbots | CoastAI",
+  description: "AI automation for real estate in Kenya. Help property agencies manage enquiries, capture buyer and tenant leads, coordinate viewing requests, and follow up with clients.",
   alternates: { canonical: "/ai-automation-for-real-estate" },
   openGraph: {
-    title: "AI Automation for Real Estate | CoastAI",
-    description: "Automate property enquiries, lead qualification, viewing requests, and customer follow-ups with CoastAI.",
+    title: "Real Estate AI Automation in Kenya | CoastAI",
+    description: "Property enquiry chatbots, lead qualification, viewing requests, and customer follow-up automation for real estate teams in Kenya.",
     url: "https://coast-ai-automation.vercel.app/ai-automation-for-real-estate",
     siteName: "CoastAI",
     type: "website"
