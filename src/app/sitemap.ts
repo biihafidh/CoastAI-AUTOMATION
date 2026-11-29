@@ -20,8 +20,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: siteUrl + "/ai-automation-for-professional-services", lastModified: new Date(), changeFrequency: "monthly", priority: 0.85 },
     { url: siteUrl + "/ai-automation-for-agriculture-agribusiness", lastModified: new Date(), changeFrequency: "monthly", priority: 0.85 },
     { url: siteUrl + "/ai-automation-for-manufacturing-industrial", lastModified: new Date(), changeFrequency: "monthly", priority: 0.85 },
-    { url: siteUrl + "/login", changeFrequency: "monthly", priority: 0.2 },
-    { url: siteUrl + "/signup", changeFrequency: "monthly", priority: 0.3 },
     { url: siteUrl + "/blog/how-ai-automation-helps-small-businesses", lastModified: new Date(), changeFrequency: "monthly", priority: 0.7 },
     { url: siteUrl + "/blog/how-to-automate-whatsapp-customer-support", lastModified: new Date(), changeFrequency: "monthly", priority: 0.7 },
     { url: siteUrl + "/blog/how-ai-chatbots-help-ecommerce-businesses-increase-sales", lastModified: new Date(), changeFrequency: "monthly", priority: 0.7 },
