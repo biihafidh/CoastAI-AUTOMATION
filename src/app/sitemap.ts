@@ -24,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: siteUrl + "/signup", changeFrequency: "monthly", priority: 0.3 },
     { url: siteUrl + "/blog/how-ai-automation-helps-small-businesses", lastModified: new Date(), changeFrequency: "monthly", priority: 0.7 },
     { url: siteUrl + "/blog/how-to-automate-whatsapp-customer-support", lastModified: new Date(), changeFrequency: "monthly", priority: 0.7 },
-    { url: siteUrl + "/blog/how-ai-chatbots-help-ecommerce-businesses-increase-sales", lastModified: new Date(), changeFrequency: "monthly", priority: 0.7 }
+    { url: siteUrl + "/blog/how-ai-chatbots-help-ecommerce-businesses-increase-sales", lastModified: new Date(), changeFrequency: "monthly", priority: 0.7 },
+    { url: siteUrl + "/blog/whatsapp-automation-kenya-lead-generation", lastModified: new Date(), changeFrequency: "monthly", priority: 0.7 }
   ];
 }
