@@ -4,12 +4,12 @@ import Link from "next/link";
 const whatsappUrl = "https://wa.me/254726495238?text=Hi%20CoastAI!%20I%27d%20like%20to%20explore%20automation%20for%20my%20retail%20business.";
 
 export const metadata: Metadata = {
-  title: "AI Automation for Retail Businesses and Shops | CoastAI",
-  description: "CoastAI helps retail businesses automate customer enquiries, product questions, WhatsApp sales conversations, order updates, lead capture, and customer follow-ups.",
+  title: "Retail AI Automation in Kenya | WhatsApp Sales & Customer Support | CoastAI",
+  description: "Help your shop or retail business automate product enquiries, WhatsApp sales conversations, lead capture, order updates and customer support. CoastAI serves retailers in Mombasa and across Kenya.",
   alternates: { canonical: "/ai-automation-for-retail" },
   openGraph: {
-    title: "AI Automation for Retail Businesses | CoastAI",
-    description: "Improve retail customer communication, sales enquiries, and everyday workflows with CoastAI.",
+    title: "Retail AI Automation in Kenya | CoastAI",
+    description: "Improve retail customer communication, sales enquiries and everyday workflows with practical AI automation from CoastAI.",
     url: "https://coast-ai-automation.vercel.app/ai-automation-for-retail",
     siteName: "CoastAI",
     type: "website"
@@ -62,7 +62,7 @@ export default function RetailAutomationPage() {
         <div className="container hero-inner">
           <div className="eyebrow hero-pill">AI AUTOMATION FOR RETAIL · KENYA & WORLDWIDE</div>
           <h1>Make every customer conversation<br /><span>easier to manage.</span></h1>
-          <p>CoastAI helps shops, retailers, and wholesalers streamline product enquiries, WhatsApp sales conversations, customer support, order updates, and everyday business workflows.</p>
+          <p>CoastAI helps shops, retailers, and wholesalers in Mombasa and across Kenya streamline product enquiries, WhatsApp sales conversations, customer support, order updates, and everyday business workflows.</p>
           <div className="hero-actions">
             <Link className="button" href="/#audit">Get a free automation audit ↗</Link>
             <a className="button-outline" href={whatsappUrl} target="_blank" rel="noopener noreferrer">Talk to CoastAI</a>
@@ -113,6 +113,32 @@ export default function RetailAutomationPage() {
           </div>
           <div className="faq-list">
             {retailTypes.map((type) => <div className="faq-item" key={type}><p>{type}</p></div>)}
+          </div>
+        </div>
+      </section>
+
+      <section className="upgrades-section">
+        <div className="container">
+          <div className="section-kicker">MORE WAYS TO GROW</div>
+          <h2>Explore related CoastAI solutions</h2>
+          <p className="section-intro">Explore connected services and practical guides for online and in-store retail teams.</p>
+          <div className="service-grid">
+            <article className="service-card">
+              <h3><Link href="/ai-automation-for-ecommerce">AI automation for e-commerce</Link></h3>
+              <p>Support online shoppers with product enquiries, customer service and sales follow-ups.</p>
+            </article>
+            <article className="service-card">
+              <h3><Link href="/ai-automation-for-small-businesses">AI automation for small businesses</Link></h3>
+              <p>Find ways to capture leads, answer common questions and streamline everyday tasks.</p>
+            </article>
+            <article className="service-card">
+              <h3><Link href="/blog/whatsapp-automation-kenya-lead-generation">WhatsApp automation for lead generation in Kenya</Link></h3>
+              <p>Learn how businesses can organize WhatsApp enquiries and follow up with potential customers.</p>
+            </article>
+            <article className="service-card">
+              <h3><Link href="/blog/how-ai-chatbots-help-ecommerce-businesses-increase-sales">How AI chatbots help e-commerce businesses increase sales</Link></h3>
+              <p>Explore ways chat assistants can support online customer journeys.</p>
+            </article>
           </div>
         </div>
       </section>
