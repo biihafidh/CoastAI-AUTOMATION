@@ -4,14 +4,14 @@ import Link from "next/link";
 const siteUrl = "https://coast-ai-automation.vercel.app";
 
 export const metadata: Metadata = {
-  title: "AI Automation for Restaurants & Food Businesses | CoastAI",
+  title: "Restaurant AI Automation in Kenya | WhatsApp Orders & Bookings | CoastAI",
   description:
-    "CoastAI helps restaurants, cafés, caterers and food businesses automate customer enquiries, WhatsApp orders, reservations, order updates and follow-ups.",
+    "Automate restaurant enquiries, WhatsApp order requests, table booking enquiries and customer follow-ups. CoastAI supports restaurants and food businesses in Mombasa and across Kenya.",
   alternates: { canonical: "/ai-automation-for-restaurants-food-businesses" },
   openGraph: {
-    title: "AI Automation for Restaurants & Food Businesses | CoastAI",
+    title: "Restaurant AI Automation in Kenya | CoastAI",
     description:
-      "Improve customer communication and streamline restaurant operations with practical AI automation from CoastAI.",
+      "Help your restaurant respond to customers, organize order enquiries and streamline everyday communication with CoastAI.",
     url: siteUrl + "/ai-automation-for-restaurants-food-businesses",
     siteName: "CoastAI",
     type: "website",
@@ -97,8 +97,8 @@ export default function RestaurantsFoodBusinessesPage() {
           <p className="eyebrow hero-pill">AI AUTOMATION · RESTAURANTS & FOOD BUSINESSES</p>
           <h1>Serve customers better with smarter restaurant automation</h1>
           <p>
-            CoastAI helps restaurants and food businesses manage customer enquiries,
-            streamline order communication and reduce repetitive admin with practical
+            CoastAI helps restaurants and food businesses in Mombasa and across Kenya manage customer enquiries,
+            streamline WhatsApp order communication and reduce repetitive admin with practical
             AI assistants and automated workflows.
           </p>
           <div className="hero-actions">
@@ -140,6 +140,32 @@ export default function RestaurantsFoodBusinessesPage() {
         </div>
       </section>
 
+      <section className="upgrades-section">
+        <div className="container">
+          <p className="section-kicker">MORE WAYS TO GROW</p>
+          <h2>Explore related CoastAI solutions</h2>
+          <p className="section-intro">See how connected customer communication and automation can support other parts of your business.</p>
+          <div className="service-grid">
+            <article className="service-card">
+              <h3><Link href="/ai-automation-for-hotels-hospitality">AI automation for hotels and hospitality</Link></h3>
+              <p>Manage guest enquiries, booking questions and follow-ups for hotels, lodges and hospitality teams.</p>
+            </article>
+            <article className="service-card">
+              <h3><Link href="/ai-automation-for-travel-tourism">AI automation for travel and tourism</Link></h3>
+              <p>Organise tour enquiries, customer questions and travel-service communication.</p>
+            </article>
+            <article className="service-card">
+              <h3><Link href="/ai-automation-for-small-businesses">AI automation for small businesses</Link></h3>
+              <p>Discover practical ways to capture leads, support customers and reduce repetitive work.</p>
+            </article>
+            <article className="service-card">
+              <h3><Link href="/blog/how-to-automate-whatsapp-customer-support">How to automate WhatsApp customer support</Link></h3>
+              <p>Learn how structured WhatsApp workflows can help your team respond to customers.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section className="faq-section">
         <div className="container">
           <p className="section-kicker">COMMON QUESTIONS</p>
@@ -164,6 +190,7 @@ export default function RestaurantsFoodBusinessesPage() {
             <a className="button" href="https://wa.me/254726495238?text=Hello%20CoastAI%2C%20I%20would%20like%20an%20automation%20consultation%20for%20my%20food%20business.">Contact CoastAI</a>
             <Link className="button button-outline" href="/#audit">Request a free audit</Link>
           </div>
+          <p><Link href="/">← Back to CoastAI home</Link></p>
         </div>
       </section>
     </main>
